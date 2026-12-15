@@ -8,7 +8,7 @@ const agents = [
     name: "Plugin Vulnerability Scanner",
     tagline: "Scan any WordPress site for outdated & vulnerable plugins",
     description:
-      "Paste a URL and get a full security audit — plugin versions, known CVEs, risk scores, and a client-ready report. Sell as a $49 one-time scan or $97/mo monitoring subscription.",
+      "Paste a URL and get a passive security check — the WordPress version, theme and plugins the site exposes, header gaps, and a client-ready report. Sell as a $49 one-time scan or $97/mo monitoring subscription.",
     income: "$97/mo per site",
     badge: "Security",
     badgeColor: "#ef4444",
