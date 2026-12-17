@@ -1,0 +1,14 @@
+# WP Agent Suite
+
+> AI agents built for WordPress professionals, made by Dev Cabin Technologies (https://devcabin.tech). Each agent solves a real problem WordPress clients pay for: run them yourself, sell them as a service, or white-label them for agencies.
+
+Site: https://wp.devcabin.tech
+More Dev Cabin products: https://products.devcabin.tech
+
+## Agents
+- [Plugin Vulnerability Scanner](https://wp.devcabin.tech/agents/vulnerability-scanner): Scan any WordPress site for outdated and vulnerable plugins. A passive check of the WordPress version, theme and plugins a site exposes, header gaps, and a client-ready report.
+- [WordPress Plugin Recommender](https://wp.devcabin.tech/agents/plugin-recommender): AI-curated plugin stacks for any business type, with compatibility checks, licensing costs, and setup instructions.
+- [Site Speed Optimizer Agent](https://wp.devcabin.tech/agents/speed-optimizer): Diagnose and fix Core Web Vitals for WordPress sites with a prioritized fix list.
+- [Monthly Maintenance Report Agent](https://wp.devcabin.tech/agents/maintenance-report): Auto-generate branded, white-label client maintenance reports.
+- [Child Theme & CSS Snippet Agent](https://wp.devcabin.tech/agents/child-theme-builder): Generate custom CSS, PHP snippets and child theme scaffolds, with conflict warnings for Divi, Elementor, and Astra.
+- [Broken Link Checker & Redirect Mapper](https://wp.devcabin.tech/agents/link-checker): Crawl sitemaps or URL lists, get live HTTP status codes, and export broken-link and redirect maps as CSV, including an import file for the WordPress Redirection plugin.
